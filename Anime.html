@@ -162,7 +162,7 @@ const appState = {
     selectedCity: null,
     travelStyle: 'balanced',
     selectedAnime: [],
-    apiBaseUrl: 'http://localhost:8001',
+    apiBaseUrl: location.protocol === 'file:' ? 'http://localhost:8001' : '',
 };
 
 // Chart instances

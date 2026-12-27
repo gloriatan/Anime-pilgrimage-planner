@@ -143,5 +143,5 @@ def health_check():
 
 if __name__ == '__main__':
     logger.info("Starting Anime Pilgrimage Planner Backend...")
-    app.run(debug=True, host='0.0.0.0', port=8001)
+    app.run(host='127.0.0.1', port=8001)
 
